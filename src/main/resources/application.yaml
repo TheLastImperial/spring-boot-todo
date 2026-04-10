@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: spring-boot-todo
+    jpa:
+        hibernate:
+            ddlAuto: update
+    datasource:
+        url: "jdbc:postgresql://localhost:5432/todo"
+        username: todo
+        password: 12345678
