@@ -1,6 +1,9 @@
 spring:
-  application:
-    name: spring-boot-todo
+    profiles:
+        active:
+            - dev
+    application:
+        name: spring-boot-todo
     jpa:
         hibernate:
             ddlAuto: update
